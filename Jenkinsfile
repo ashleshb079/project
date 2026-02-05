@@ -20,7 +20,7 @@ pipeline {
             steps {
                 sh '''
                 docker rm -f fproject || true
-                docker run -d --name fproject-container -p 8082:80 fproject:latest
+                docker run -d --name fpcontainer -p 8082:80 fproject:latest
                 '''
             }
         }
