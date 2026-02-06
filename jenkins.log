@@ -24,3 +24,62 @@ webroot: /root/.jenkins/war
 2026-02-06 04:50:50.508+0000 [id=31]	INFO	jenkins.InitReactorRunner$1#onAttained: Configuration for all jobs updated
 2026-02-06 04:50:50.666+0000 [id=32]	INFO	jenkins.InitReactorRunner$1#onAttained: Completed initialization
 2026-02-06 04:50:50.720+0000 [id=23]	INFO	hudson.lifecycle.Lifecycle#onReady: Jenkins is fully up and running
+2026-02-06 05:09:45.048+0000 [id=20]	INFO	hudson.util.Retrier#start: Attempt #1 to do the action check updates server
+2026-02-06 05:09:47.904+0000 [id=20]	INFO	h.m.DownloadService$Downloadable#load: Obtained the updated data file for hudson.tasks.Maven.MavenInstaller
+2026-02-06 05:09:48.077+0000 [id=20]	INFO	h.m.DownloadService$Downloadable#load: Obtained the updated data file for hudson.tasks.Ant.AntInstaller
+2026-02-06 05:09:48.309+0000 [id=20]	INFO	h.m.DownloadService$Downloadable#load: Obtained the updated data file for hudson.plugins.gradle.GradleInstaller
+2026-02-06 05:09:48.310+0000 [id=20]	INFO	hudson.util.Retrier#start: Performed the action check updates server successfully at the attempt #1
+2026-02-06 05:12:00.452+0000 [id=20]	INFO	hudson.PluginManager#install: Starting installation of a batch of 1 plugins plus their dependencies
+2026-02-06 05:12:00.567+0000 [id=272]	INFO	h.model.UpdateCenter$DownloadJob#run: Starting the installation of github-pullrequest on behalf of ashlesh
+2026-02-06 05:12:00.569+0000 [id=272]	INFO	h.m.UpdateCenter$UpdateCenterConfiguration#download: Downloading github-pullrequest
+2026-02-06 05:12:01.075+0000 [id=272]	INFO	h.model.UpdateCenter$DownloadJob#run: Installation successful: github-pullrequest
+2026-02-06 05:12:01.075+0000 [id=272]	INFO	h.m.UpdateCenter$CompleteBatchJob#run: Completing installing of plugin batch…
+2026-02-06 05:12:02.517+0000 [id=282]	INFO	jenkins.InitReactorRunner$1#onAttained: Started initialization
+2026-02-06 05:12:02.519+0000 [id=285]	INFO	jenkins.InitReactorRunner$1#onAttained: Listed all plugins
+2026-02-06 05:12:02.519+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: Prepared all plugins
+2026-02-06 05:12:02.520+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: Started all plugins
+2026-02-06 05:12:02.520+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: Augmented all extensions
+2026-02-06 05:12:02.520+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: System config loaded
+2026-02-06 05:12:02.520+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: System config adapted
+2026-02-06 05:12:02.520+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: Loaded all jobs
+2026-02-06 05:12:02.521+0000 [id=284]	INFO	jenkins.InitReactorRunner$1#onAttained: Configuration for all jobs updated
+2026-02-06 05:12:02.521+0000 [id=282]	INFO	jenkins.InitReactorRunner$1#onAttained: Completed initialization
+2026-02-06 05:12:02.521+0000 [id=272]	INFO	h.m.UpdateCenter$CompleteBatchJob#run: Completed installation of 1 plugins in 2 sec
+2026-02-06 05:12:13.738+0000 [id=16]	INFO	hudson.model.UpdateCenter#doSafeRestart: Scheduling Jenkins reboot
+2026-02-06 05:12:13.743+0000 [id=287]	INFO	hudson.lifecycle.Lifecycle#onStatusUpdate: Restart in 10 seconds
+2026-02-06 05:12:23.770+0000 [id=287]	INFO	hudson.lifecycle.Lifecycle#onStop: Stopping Jenkins as requested by ashlesh
+2026-02-06 05:12:23.806+0000 [id=287]	INFO	hudson.lifecycle.Lifecycle#onStatusUpdate: Stopping Jenkins
+2026-02-06 05:12:23.854+0000 [id=287]	INFO	jenkins.model.Jenkins$17#onAttained: Started termination
+2026-02-06 05:12:23.885+0000 [id=287]	INFO	h.p.b.global.Lifecycle#shutdown: Shutdown complete - Global TimeOut ScheduledExecutorService had 0 tasks pending
+2026-02-06 05:12:23.885+0000 [id=287]	INFO	jenkins.model.Jenkins$17#onAttained: Completed termination
+2026-02-06 05:12:23.885+0000 [id=287]	INFO	jenkins.model.Jenkins#_cleanUpDisconnectComputers: Starting node disconnection
+2026-02-06 05:12:23.897+0000 [id=287]	INFO	jenkins.model.Jenkins#_cleanUpShutdownPluginManager: Stopping plugin manager
+2026-02-06 05:12:23.941+0000 [id=287]	INFO	jenkins.model.Jenkins#_cleanUpPersistQueue: Persisting build queue
+2026-02-06 05:12:23.951+0000 [id=287]	INFO	jenkins.model.Jenkins#_cleanUpAwaitDisconnects: Waiting for node disconnection completion
+2026-02-06 05:12:23.951+0000 [id=287]	INFO	hudson.lifecycle.Lifecycle#onStatusUpdate: Jenkins stopped
+2026-02-06 05:12:24.892+0000 [id=20]	WARNING	h.s.HttpSessionContextIntegrationFilter2#hasInvalidSessionSeed: Encountered IllegalStateException trying to get a user. System init may not have completed yet. Invalidating user session.
+Running from: /home/ubuntu/firstproject/jenkins.war
+webroot: /root/.jenkins/war
+2026-02-06 05:12:27.535+0000 [id=1]	INFO	winstone.Logger#logInternal: Beginning extraction from war file
+2026-02-06 05:12:27.737+0000 [id=1]	WARNING	o.e.j.ee9.nested.ContextHandler#setContextPath: Empty contextPath
+2026-02-06 05:12:27.950+0000 [id=1]	INFO	org.eclipse.jetty.server.Server#doStart: jetty-12.1.5; built: 2025-12-03T22:18:24.732Z; git: 4905d09d7b6801e792d7b73946cf7b66e4be25d6; jvm 17.0.18+8-Ubuntu-122.04.1
+2026-02-06 05:12:29.777+0000 [id=1]	INFO	o.e.j.e.w.StandardDescriptorProcessor#visitServlet: NO JSP Support for /, did not find org.eclipse.jetty.ee9.jsp.JettyJspServlet
+2026-02-06 05:12:29.917+0000 [id=1]	INFO	o.e.j.s.DefaultSessionIdManager#doStart: Session workerName=node0
+2026-02-06 05:12:31.397+0000 [id=1]	INFO	hudson.WebAppMain#contextInitialized: Jenkins home directory: /root/.jenkins found at: $user.home/.jenkins
+2026-02-06 05:12:31.872+0000 [id=1]	INFO	o.e.j.s.handler.ContextHandler#doStart: Started oeje9n.ContextHandler$CoreContextHandler@6754ef00{Jenkins v2.541.1,/,b=file:///root/.jenkins/war/,a=AVAILABLE,h=oeje9n.ContextHandler$CoreContextHandler$CoreToNestedHandler@619bd14c{STARTED}}
+2026-02-06 05:12:31.920+0000 [id=1]	INFO	o.e.j.server.AbstractConnector#doStart: Started oejs.ServerConnector@7e8e8651{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+2026-02-06 05:12:31.926+0000 [id=1]	INFO	org.eclipse.jetty.server.Server#doStart: Started oejs.Server@61e3a1fd{STARTING}[12.1.5,sto=0] @3980ms
+2026-02-06 05:12:31.932+0000 [id=24]	INFO	winstone.Logger#logInternal: Winstone Servlet Engine running: controlPort=disabled
+2026-02-06 05:12:32.647+0000 [id=23]	INFO	jenkins.model.Jenkins#<init>: Starting version 2.541.1
+2026-02-06 05:12:33.117+0000 [id=30]	INFO	jenkins.InitReactorRunner$1#onAttained: Started initialization
+2026-02-06 05:12:34.033+0000 [id=31]	INFO	jenkins.InitReactorRunner$1#onAttained: Listed all plugins
+2026-02-06 05:12:44.477+0000 [id=32]	INFO	jenkins.InitReactorRunner$1#onAttained: Prepared all plugins
+2026-02-06 05:12:44.586+0000 [id=30]	INFO	jenkins.InitReactorRunner$1#onAttained: Started all plugins
+2026-02-06 05:12:44.638+0000 [id=29]	INFO	jenkins.InitReactorRunner$1#onAttained: Augmented all extensions
+2026-02-06 05:12:45.868+0000 [id=31]	INFO	h.p.b.g.GlobalTimeOutConfiguration#load: global timeout not set
+2026-02-06 05:12:49.073+0000 [id=32]	INFO	jenkins.InitReactorRunner$1#onAttained: System config loaded
+2026-02-06 05:12:49.077+0000 [id=32]	INFO	jenkins.InitReactorRunner$1#onAttained: System config adapted
+2026-02-06 05:12:50.147+0000 [id=31]	INFO	jenkins.InitReactorRunner$1#onAttained: Loaded all jobs
+2026-02-06 05:12:50.263+0000 [id=31]	INFO	jenkins.InitReactorRunner$1#onAttained: Configuration for all jobs updated
+2026-02-06 05:12:50.432+0000 [id=32]	INFO	jenkins.InitReactorRunner$1#onAttained: Completed initialization
+2026-02-06 05:12:50.516+0000 [id=23]	INFO	hudson.lifecycle.Lifecycle#onReady: Jenkins is fully up and running
