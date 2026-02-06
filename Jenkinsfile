@@ -19,7 +19,7 @@ pipeline {
         stage('Run Docker Container') {
             steps {
                 sh '''
-                docker rm -f fproject || true
+                docker rm -f fpcontainer || true
                 docker run -d --name fpcontainer -p 8082:80 fproject:latest
                 '''
             }
